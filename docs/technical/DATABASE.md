@@ -4,7 +4,7 @@ This is a conceptual starting model, not a finalized schema. PostgreSQL is the i
 
 ## Entities
 
-- **User** — identity owned by the selected auth system; avoid duplicating credentials.
+- **User** — Supabase Auth identity; reference its stable user ID and avoid duplicating credentials. Whether anonymous onboarding is allowed and how it migrates to an account remains open.
 - **TasteProfile** — user-level profile metadata and optional derived profile version/timestamp.
 - **CatalogItem** — normalized movie or series identity, with media type, title, descriptive metadata, and provider reference (provider + external ID). Keep provider-specific payloads at the integration boundary where possible.
 - **Favorite** — explicit user selection linking a user/profile to a catalog item.
@@ -25,4 +25,4 @@ Use stable internal IDs and a uniqueness constraint on `(provider, external_id)`
 
 ## Unresolved before schema implementation
 
-Authentication and anonymous onboarding migration; retention/deletion/export obligations; watched history and watchlist scope; exact signal taxonomy and weight/version strategy; catalog refresh and TMDB attribution fields; whether explanations are stored or generated from stored inputs. Apply user-scoped access controls and validate policies with tests before client access.
+Anonymous onboarding and profile migration; retention/deletion/export obligations; watched history and watchlist scope; exact signal taxonomy and weight/version strategy; catalog refresh and TMDB attribution fields; whether explanations are stored or generated from stored inputs. Apply user-scoped access controls and validate policies with tests before client access.

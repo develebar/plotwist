@@ -20,4 +20,4 @@ Use the proposed stack as the starting direction: React + TypeScript + Vite for 
 
 ## Consequences
 
-The team can begin with a conventional typed web client and relational model. Provider and platform boundaries should remain isolated to preserve options. Before implementation, resolve authentication, server-side secret handling/provider access, deployment, TMDB terms/attribution, and privacy/retention. This ADR does not settle those questions or imply dependencies are installed.
+The team can begin with a conventional typed web client and relational model. Provider and platform boundaries should remain isolated to preserve options. Authentication methods are recorded separately in ADR-002. Before production, resolve server-side secret handling/provider access, deployment, TMDB terms/attribution, and privacy/retention. This ADR does not settle those questions or imply dependencies are installed.

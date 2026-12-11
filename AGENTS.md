@@ -15,4 +15,4 @@ Plotwist helps people discover movies and TV series through recommendations shap
 
 ## Current project status
 
-The repository has a Vite + React + TypeScript starter scaffold and project documentation. Product features and backend integrations are not implemented. Do not add them unless requested; do not install dependencies unless the task calls for it.
+The repository has a Vite + React + TypeScript scaffold, initial Supabase Auth UI for Google and email magic links, and project documentation. Google provider configuration, data tables, catalog integration, and discovery features are not complete. Do not add product features unless requested; do not install dependencies unless the task calls for it.

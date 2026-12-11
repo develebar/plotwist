@@ -14,7 +14,7 @@ Deliver a usable end-to-end loop that gathers a small amount of preference data,
 - Personalized movie and TV series recommendations with concise explanations.
 - Feedback on recommendations that is persisted and can affect subsequent results.
 - A quick decision tool (Smart Roulette) using eligible recommendations or catalog items.
-- Basic account/session handling and persistence, subject to the authentication decision.
+- Account/session handling through Supabase Auth (Google OAuth and email magic link) and persistence.
 - Clear loading, empty, and error states; usable responsive interface.
 
 ### P1 — after the core loop is working
@@ -33,7 +33,7 @@ Deliver a usable end-to-end loop that gathers a small amount of preference data,
 
 ## Assumptions and open decisions
 
-The initial catalog provider is TMDB (technical direction), but permitted use, attribution, image handling, and refresh strategy need verification before launch. Authentication, anonymous-user migration, watchlist/history scope, availability data, supported regions, and Smart Roulette eligibility/controls are unresolved. The MVP requires some persistence, but the account model must be decided before implementation.
+The initial catalog provider is TMDB (technical direction), but permitted use, attribution, image handling, and refresh strategy need verification before launch. Whether onboarding supports anonymous users and migrates their profile, watchlist/history scope, availability data, supported regions, and Smart Roulette eligibility/controls are unresolved. Google OAuth and magic link are the accepted account methods (ADR-002).
 
 ## MVP acceptance signals
 

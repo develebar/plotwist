@@ -7,7 +7,7 @@ Initial direction from the project brief; detailed implementation choices remain
 ## Shape
 
 - **Web client:** React + TypeScript + Vite. Tailwind CSS for styling and Motion for purposeful interface animation.
-- **Application services:** Supabase for PostgreSQL-backed persistence and the platform capabilities selected for the MVP. Keep provider access and recommendation logic behind clear interfaces so the UI does not depend on TMDB or ranking implementation details.
+- **Application services:** Supabase for PostgreSQL-backed persistence and Supabase Auth. The initial sign-in methods are Google OAuth and email magic link (see ADR-002). Keep provider access and recommendation logic behind clear interfaces so the UI does not depend on TMDB or ranking implementation details.
 - **Catalog integration:** TMDB as the initial external catalog source. Normalize provider responses at the boundary and retain provider identifiers for traceability.
 - **Recommendation path:** profile signals and catalog metadata feed a versioned, explainable ranking module. Begin with transparent rules; add vector search only if evaluation demonstrates value.
 - **Tests:** Vitest and React Testing Library for client and module behavior. Add integration coverage around persistence/provider boundaries as those are implemented.
@@ -22,4 +22,4 @@ Keep privileged provider or database credentials server-side. Use Supabase row-l
 
 ## Not decided
 
-Authentication mode, whether to use Supabase Edge Functions or another server-side boundary, hosting/deployment target, catalog sync/cache strategy, observability provider, and privacy/retention requirements. Resolve only when needed by a concrete MVP flow.
+Whether to use Supabase Edge Functions or another server-side boundary, hosting/deployment target, catalog sync/cache strategy, observability provider, and privacy/retention requirements. Resolve only when needed by a concrete MVP flow.
